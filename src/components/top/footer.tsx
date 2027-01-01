@@ -4,7 +4,7 @@ import commonStyles from '../../styles/common.module.css';
 export default function Footer() {
     return (
         <footer className={commonStyles.section}>
-            <p className={styles.copyright}>(c) 2023 - 2026 ざわたく all rights reserved.</p>
+            <p className={styles.copyright}>(c) 2023 - 2027 ざわたく all rights reserved.</p>
         </footer>
     )
 }
